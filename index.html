@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tuproq va suv — hayot manbai</title>
+<meta name="claude:search" content="Oʻzbek tilidagi interaktiv taʼlim sayti: tuproq va suv ifloslanishi, ion bogʻlanishli birikmalar, virtual laboratoriya, tozalash usullari, innovatsiyalar va 10 savollik test. Yashil-firuza ekologik dizayn, animatsiyalar.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="prog"></div>
+<nav aria-label="Asosiy menyu"><b>💧 EkoLab</b>
+<a href="#hero">Bosh sahifa</a><a href="#muammo">Muammo</a><a href="#ion">Ion birikmalar</a><a href="#lab">Virtual laboratoriya</a><a href="#tozalash">Tozalash usullari</a><a href="#innov">Innovatsiyalar</a><a href="#test">Test</a><a href="#xulosa">Xulosa</a></nav>
+
+<section id="hero"><div id="pts"></div><div class="w" style="position:relative;z-index:2">
+<div class="earth"><i style="width:50px;height:34px;top:30px;left:0"></i><i style="width:40px;height:50px;top:70px;left:-60px"></i><i style="width:36px;height:24px;top:100px;left:-110px"></i></div>
+<h1>Tuproq va suv — hayot manbai</h1>
+<p>Tuproq va suv ifloslanishida ion bogʻlanishli birikmalarni aniqlash va ekologik tozalash yechimlari.</p>
+<a class="btn" href="#ion">Loyihani oʻrganish</a> &nbsp; <a class="btn o" href="#lab">Muammoni aniqlash</a>
+</div>
+<svg class="wave" viewBox="0 0 1200 100" preserveAspectRatio="none"><path d="M0 50Q150 0 300 50T600 50T900 50T1200 50V100H0Z" fill="rgba(34,211,238,.25)"/><path d="M0 65Q150 20 300 65T600 65T900 65T1200 65V100H0Z" fill="#07222b"/></svg></section>
+
+<section id="muammo" style="background:var(--bg2)"><div class="w"><h2 class="rv">Muammo haqida</h2>
+<p class="sub rv">Ifloslanish — tabiiy muhitga zararli moddalarning me’yoridan ortiq miqdorda tushishi. Ion shaklidagi tuzlar va ogʻir metallar suvda erib, tuproq va suv orqali oziq-ovqat zanjiriga oʻtadi.</p>
+<div class="grid" id="probs"></div>
+<div class="grid" style="margin-top:20px">
+<div class="card rv"><div class="num" data-n="2.2" data-d="1">0</div><b>milliard odam</b><br><small style="color:var(--mu)">xavfsiz boshqariladigan ichimlik suvidan foydalana olmaydi (2022). Manba: JSST/YuNISEF JMP.</small></div>
+<div class="card rv"><div class="num" data-n="33" data-s="%">0</div><b>dunyo tuproqlari</b><br><small style="color:var(--mu)">oʻrtacha va kuchli darajada degradatsiyaga uchragan. Manba: FAO, 2015.</small></div>
+<div class="card rv"><div class="num" data-n="70" data-s="%">0</div><b>chuchuk suv olinishi</b><br><small style="color:var(--mu)">qishloq xoʻjaligiga sarflanadi. Manba: FAO AQUASTAT.</small></div></div></div></section>
+
+<section id="ion"><div class="w"><h2 class="rv">Ion bogʻlanishli birikmalar</h2>
+<div class="grid">
+<div class="card rv"><div class="ic">⚛️</div><h3>Ion bogʻlanish</h3>Metall atomi elektron beradi, metallmas atom elektron qabul qiladi. Hosil boʻlgan qarama-qarshi zaryadli ionlar elektrostatik tortishish bilan bogʻlanadi.</div>
+<div class="card rv"><div class="ic">➕➖</div><h3>Kation va anion</h3>Kation — musbat zaryadli ion (Na⁺, Cu²⁺, Pb²⁺). Anion — manfiy zaryadli ion (Cl⁻, NO₃⁻, SO₄²⁻).</div>
+<div class="card rv"><div class="ic">💧</div><h3>Suvda erishi</h3>Qutbli suv molekulalari ionlarni oʻrab oladi (gidratlanish) va kristall panjarani buzadi. Natijada eritma elektr tokini oʻtkazadi.</div>
+<div class="card rv"><div class="ic">🌱</div><h3>Tuproq va suvdagi roli</h3>K⁺, NO₃⁻, Ca²⁺ — oʻsimliklar uchun ozuqa. Ammo miqdori oshsa yoki Pb²⁺, Cu²⁺ kabi ionlar boʻlsa, ular ifloslantiruvchiga aylanadi.</div></div>
+<h3 style="margin-top:36px">Birikmani tanlang</h3><div class="chips" id="ionchips"></div><div id="ionbox"></div>
+<div class="warn">Zaharlilik konsentratsiya, kimyoviy shakl va ta’sir davomiyligiga bogʻliq. Masalan, NaCl va KNO₃ me’yorda foydali yoki betarafdir, lekin ortiqcha miqdorda tuproqni sho‘rlantiradi va suvni ifloslantiradi.</div></div></section>
+
+<section id="lab" style="background:var(--bg2)"><div class="w"><h2 class="rv">Virtual laboratoriya</h2>
+<div class="warn">⚠️ Bu — virtual laboratoriya namoyishi. Koʻrsatilgan natijalar real oʻlchov emas, taxminiy oʻquv qiymatlaridir. Ishonchli aniqlash uchun akkreditatsiyalangan laboratoriya usullari (ionometriya, titrlash, ICP-MS, AAS) kerak.</div>
+<p>Namunani tanlang:</p><div class="chips" id="smp"></div>
+<div class="res" id="lres"></div>
+<h3 style="margin-top:30px">Sifat reaksiyalari (tenglamalar)</h3><div class="grid" id="eqs"></div></div></section>
+
+<section id="tozalash"><div class="w"><h2 class="rv">Tuproqni tozalash usullari</h2><div class="grid" id="soil"></div>
+<h2 class="rv" style="margin-top:70px">Suvni tozalash usullari</h2>
+<p class="sub">Bosqichni bosib batafsil ma’lumot oling.</p>
+<div class="flow" id="flow"></div><div class="card" id="fdet" aria-live="polite"></div>
+<div class="grid" style="margin-top:20px"><div class="card" style="border-color:var(--g)"><b style="color:var(--g)">✔ Erigan ionlarni ajratadi</b><br>Teskari osmos, ion almashinish filtrlari, ayrim maxsus membranalar (nanofiltratsiya), koagulyatsiya (qisman, metall gidroksidlari shaklida).</div><div class="card" style="border-color:var(--bad)"><b style="color:var(--bad)">✘ Ajratmaydi</b><br>Oddiy mexanik filtrlash faqat qattiq zarrachalarni tutadi; erigan NaCl, NO₃⁻ yoki Cu²⁺ ionlari filtrdan oʻtib ketadi.</div></div></div></section>
+
+<section id="innov" style="background:var(--bg2)"><div class="w"><h2 class="rv">Bizning ekologik innovatsion takliflarimiz</h2><div class="grid" id="ideas"></div></div></section>
+
+<section id="test"><div class="w" style="max-width:760px"><h2 class="rv">Bilimlarni sinash</h2><div class="card" id="quiz"></div></div></section>
+
+<section style="background:var(--bg2)"><div class="w"><h2 class="rv">Ekologik xabardorlik</h2><div class="grid" id="awr"></div>
+<details class="card" style="margin-top:20px"><summary>Manbalar</summary><small style="color:var(--mu)">JSST/YuNISEF JMP, “Progress on household drinking water, sanitation and hygiene 2000–2022”. FAO, “Status of the World’s Soil Resources” (2015). FAO AQUASTT. JSST, “Guidelines for drinking-water quality” (nitrat 50 mg/l, qoʻrgʻoshin 0,01 mg/l, mis 2 mg/l).</small></details></div></section>
+
+<section><div class="w"><h2 class="rv">Galereya</h2><div class="gal" id="gal"></div></div></section>
+
+<section id="xulosa" style="text-align:center;background:radial-gradient(ellipse at 50% 100%,#0b4a4f,var(--bg))"><div class="w" style="max-width:800px">
+<h2 class="rv" style="font-size:clamp(2rem,5vw,3.6rem)">Tabiatni asrash — kelajakni asrash!</h2>
+<p class="rv">Ion shaklidagi ifloslantiruvchilar koʻzga koʻrinmaydi, lekin ichimlik suvi, hosildorlik va inson salomatligiga bevosita ta’sir qiladi. Ularni oʻz vaqtida aniqlash — tozalash usulini toʻgʻri tanlashning birinchi qadami. Fitoremediatsiya, adsorbsiya, ion almashinish va membrana texnologiyalari bilan birga aqlli monitoring tizimlari tuproq va suvni kelajak avlodlar uchun saqlab qolishga yordam beradi.</p>
+<button class="btn" id="cta">Ekologik kelajak sari!</button><p id="ctam" style="color:var(--g);min-height:30px;margin-top:16px"></p></div></section>
+<footer>© EkoLab — taʼlim loyihasi. Barcha virtual natijalar oʻquv maqsadida.</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
